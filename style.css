@@ -1,0 +1,46 @@
+:root {
+ --main-color: #fcc9e9;
+--text-color: #9a3b5f;
+--bg-color-01: #bb6acd;
+--bg-color-02: #5c7ab1;
+--color-00: #000000;
+}
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   text-decoration: none;
+   border: none;
+   outline: none;
+   scroll-behavior: smooth;
+
+}
+html {
+    font-family: 'cursive';
+    font-size: 16px;
+}
+body {
+    background-color: var(--bg-color-01);
+    color: var(--text-color);
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.1rem;
+    background-color: var(--bg-color-01);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   
+    z-index: index 100;
+}
+
+.logo {
+    font-size: 1.7rem;
+    color: var(--color-00);
+    font-weight: 600;
+    cursor: default;
+    
+}
